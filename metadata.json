@@ -1,0 +1,6 @@
+{
+  "name": "Toseef AI Agent",
+  "description": "An autonomous, voice-driven on-device Android UI agent that operates other apps on your behalf by reading the screen and tapping through it, with explicit user consent.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

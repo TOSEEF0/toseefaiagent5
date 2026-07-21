@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tosify AI Agent</string>
+    <string name="accessibility_description">Tosify AI Agent uses this service to click, type, scroll, and automate touchscreen interactions on WhatsApp and YouTube on behalf of the user.</string>
+</resources>
